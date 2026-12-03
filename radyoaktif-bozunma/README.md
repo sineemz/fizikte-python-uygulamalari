@@ -53,7 +53,7 @@ $$N_x(t) = \frac{\lambda_i N_i(0)}{\lambda_x - \lambda_i}\left(e^{-\lambda_i t} 
 | `grafik_iyot_ksenon.png` | 2. problem: iyot-135 ve ksenon-135 |
 | `grafik_euler_rk4_hata.png` | Euler ve RK4 hata karşılaştırması |
 
-## Çalıştırma
+## Calistirma
 
 Gerekli kütüphaneler:
 
