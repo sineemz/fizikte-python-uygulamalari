@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 # ORTAK PARAMETRELER
 
 lam_i = 0.1044    # iyot-135 bozunma sabiti (1/saat)
-lam_x = 0.753     # ksenon-135 bozunma sabiti (1/saat)  (0.0753 olabilir, ödev metnini kontrol et)
+lam_x = 0.753     # ksenon-135 bozunma sabiti (1/saat)  
 Ni0 = 100.0       # başlangıç iyot atom sayısı
 Nx0 = 0.0         # başlangıç ksenon atom sayısı
 h = 0.05          # adım (saat)
