@@ -21,7 +21,7 @@ Ksenon-135, iyot-135'in bozunmasıyla oluşur ve kendisi de radyoaktiftir.
 | Parametre | Değer |
 |---|---|
 | İyot-135 bozunma sabiti, λᵢ | 0.1044 saat⁻¹ |
-| Ksenon-135 bozunma sabiti, λₓ | 0.753 saat⁻¹ |
+| Ksenon-135 bozunma sabiti, λₓ | 0.0758 saat⁻¹ |
 | Adım büyüklüğü, h | 0.05 saat |
 
 ## Yöntem
